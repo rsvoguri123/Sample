@@ -1,0 +1,22 @@
+fix a H atom on the formic acid 
+
+not sure towards COOH
+not sure towards secondary amine
+
+check if there is any three centered calculation available in the literature.
+proton migration or proton conductivity
+
+=========================
+
+SUL - PEG
+
+powder-XRD - 
+SXRD - pbca
+ED pca21
+
+both refine using powder-XRDD using Rietveld
+
+
+===========================================
+
+Expert Level ==> 
